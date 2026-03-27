@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Evolve by Fran Beebe | A Journey Through Humanity</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#b7cdac",
+              "secondary-fixed-dim": "#86a67d",
+              "secondary": "#3e5238",
+              "on-primary-fixed": "#1a2e16",
+              "on-error": "#ffffff",
+              "primary-container": "#4a6341",
+              "on-surface-variant": "#444941",
+              "outline": "#74796e",
+              "inverse-surface": "#2f312c",
+              "tertiary-container": "#b7ccd9",
+              "primary-fixed-dim": "#b7cdac",
+              "secondary-fixed": "#cfe6c4",
+              "surface-container": "#f1f2ed",
+              "on-primary-container": "#ffffff",
+              "on-primary-fixed-variant": "#394c33",
+              "surface": "#fcfdf6",
+              "surface-container-lowest": "#ffffff",
+              "inverse-on-surface": "#f1f2ed",
+              "surface-bright": "#fcfdf6",
+              "on-secondary-container": "#3e5238",
+              "on-secondary-fixed": "#0e200a",
+              "surface-container-highest": "#e2e3dd",
+              "secondary-container": "#d7e8cd",
+              "on-background": "#1a1c19",
+              "on-secondary": "#ffffff",
+              "on-error-container": "#93000a",
+              "surface-tint": "#506449",
+              "on-tertiary-fixed": "#001e2f",
+              "surface-dim": "#dadbd4",
+              "surface-container-low": "#f4f5ef",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed": "#c9e6ff",
+              "surface-variant": "#e1e4d9",
+              "on-surface": "#1a1c19",
+              "on-tertiary-fixed-variant": "#224b64",
+              "tertiary": "#3c627d",
+              "tertiary-fixed-dim": "#a5cbea",
+              "background": "#fcfdf6",
+              "outline-variant": "#c4c8ba",
+              "error": "#ba1a1a",
+              "primary-fixed": "#d3eabc",
+              "on-primary": "#ffffff",
+              "primary": "#506449",
+              "surface-container-high": "#e8e9e2",
+              "error-container": "#ffdad6",
+              "on-tertiary-container": "#001d33",
+              "on-secondary-fixed-variant": "#273b22"
+            },
+            fontFamily: {
+              "headline": ["Newsreader", "serif"],
+              "body": ["Inter", "sans-serif"],
+              "label": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .organic-path {
+            height: 1px;
+            width: 100%;
+            background: linear-gradient(90deg, transparent, currentColor, transparent);
+            opacity: 0.3;
+        }
+        .discovery-deck::-webkit-scrollbar { display: none; }
+        .discovery-deck { -ms-overflow-style: none; scrollbar-width: none; }
+        .excerpt-bg {
+            background-image: radial-gradient(circle at center, rgba(80, 100, 73, 0.03) 0%, transparent 70%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Top Navigation -->
+<header class="fixed top-0 z-50 w-full bg-surface/80 backdrop-blur-md border-b border-outline-variant/10">
+<nav class="flex justify-between items-center max-w-7xl mx-auto w-full px-8 py-5">
+<a class="text-2xl font-headline italic text-primary tracking-tight" href="#">Fran Beebe</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-primary border-b border-primary/30 pb-1 font-body text-sm tracking-wide" href="#">The Journey</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body text-sm tracking-wide" href="#">Read &amp; Reflect</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body text-sm tracking-wide" href="#">Purchase</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body text-sm tracking-wide" href="#">Mission</a>
+<button class="ml-4 px-6 py-2 bg-primary text-on-primary rounded-full font-body text-sm hover:opacity-90 active:scale-95 transition-all">Begin</button>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative min-h-[85vh] flex items-center px-8 overflow-hidden">
+<div class="max-w-7xl mx-auto w-full grid lg:grid-cols-2 gap-16 items-center">
+<div class="z-10">
+<span class="text-secondary font-label text-sm uppercase tracking-[0.2em] mb-6 block">An Inquiry into the Human Spirit</span>
+<h1 class="font-headline text-5xl md:text-7xl text-on-surface leading-[1.1] mb-8">
+                    What does it mean to <span class="italic text-primary">truly evolve?</span>
+</h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-xl mb-10 leading-relaxed">
+                    A decade-long observation of resilience, seen through the curious eyes of a child and chronicled by a witness to the persistence of life.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="px-8 py-4 bg-primary text-on-primary rounded-xl font-body font-medium flex items-center gap-2 hover:shadow-xl transition-all" style="box-shadow: 0 10px 30px rgba(80, 100, 73, 0.15);">
+                        Explore the Narrative
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="px-8 py-4 bg-surface-container-low text-primary border border-outline-variant/30 rounded-xl font-body font-medium hover:bg-surface-container-high transition-colors">
+                        The Mission
+                    </button>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-[4/5] rounded-[2.5rem] overflow-hidden shadow-2xl bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Sophisticated botanical illustration of a deep-rooted plant with elegant gold-leaf accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDzTxprIznH9q2uk0HvVL1uxahShFb5yl2KTA7W0XX6EqJyKYTEXK4HDkCWzk9G_Yjhy4jVCpvUoqrFVr6JTlNRfvF45uueNtZKEXMBpyAZ0-NZ_iPZ11Kh5V-oR_SnvgT0KT8jsqR6lcXfGMMH5D8n_MPbA4GJ0X_krlDXXv5ipxl88krevdWy71LevVp6r1J9VeuAtfs27T8hjorQJuTJbJatIDKy8631X9eF5xgO_ZHOoDqYVJ8GqpySNO_ctUl1aq_NLdGz_o"/>
+</div>
+<div class="absolute -bottom-6 -right-6 w-32 h-32 bg-secondary-container rounded-full blur-2xl opacity-40"></div>
+</div>
+</div>
+</section>
+<!-- Path Divider -->
+<div class="max-w-4xl mx-auto px-8 py-16">
+<div class="organic-path text-primary/40"></div>
+</div>
+<!-- Introduction Section -->
+<section class="max-w-7xl mx-auto px-8 mb-32">
+<div class="grid md:grid-cols-12 gap-16 items-center">
+<div class="md:col-span-5 order-2 md:order-1">
+<div class="relative group">
+<div class="absolute inset-0 bg-primary/10 rounded-3xl rotate-3 group-hover:rotate-0 transition-transform duration-500"></div>
+<img class="relative rounded-3xl w-full object-cover aspect-square shadow-lg" data-alt="Refined black and white photograph of tree rings representing time and growth" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7XvKD9xAIZIe6P6i5AfMNH0MVeerywotilL5js6TsbEQ0PCUZWUsyEm0m1jMvLNoF1i_t2-72sFBgwf5RO1uyliMV3DMohpw13InqRC2hzUwLyxYYj-WT42ZrZIQrm2obJQe0d--0bajW9rD0ZllyeMeJHG0Xj3UpeAZC9FNPs36TGmf2QFXpWIhkKSk9InS21RikldrBhWyElcoeq_2KdFvl3eFC1TpStu6Ej3zqEhaPMFm7ePNDjI3D0Mp4uUXfOZ4549Mwt04"/>
+</div>
+</div>
+<div class="md:col-span-7 order-1 md:order-2">
+<h2 class="font-headline text-4xl md:text-5xl mb-8">The Roots of Resilience</h2>
+<div class="space-y-6 text-lg text-on-surface-variant leading-relaxed">
+<p>
+<em>Evolve</em> is an exploration of the quiet ways we adapt to the shifting terrain of existence. It began as a series of notes on the resilience of the human spirit—not in the face of grand tragedy, but in the subtle daily acts of continuing.
+                    </p>
+<p>
+                        By looking back at the world through a lens of childhood wonder, we rediscover the "invisible threads" that bind us. This is not a study of survival, but of blooming; of how we turn the weight of experience into the anchor of our character.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Excerpt Section -->
+<section class="py-32 excerpt-bg overflow-hidden border-y border-outline-variant/10">
+<div class="max-w-4xl mx-auto px-8 text-center">
+<span class="material-symbols-outlined text-primary/40 text-4xl mb-8">format_quote</span>
+<blockquote class="font-headline text-3xl md:text-4xl italic text-on-surface leading-snug mb-12">
+                "I watched the ants carry crumbs three times their size across the cracked driveway. They didn't ask why the path was broken; they only looked for the next level stone. I realized then that growing up wasn't about finding a smooth path, but learning how to carry your own weight across the gaps."
+            </blockquote>
+<p class="font-label text-sm uppercase tracking-widest text-secondary">— From Chapter II: The Small Giants</p>
+</div>
+</section>
+<!-- The Journey (Discovery Deck) -->
+<section class="bg-surface-container-low py-32 overflow-hidden">
+<div class="max-w-7xl mx-auto px-8 mb-16 flex flex-col md:flex-row justify-between items-end gap-6">
+<div>
+<h2 class="font-headline text-4xl md:text-5xl mb-4">The Life Journey</h2>
+<p class="text-on-surface-variant max-w-md italic">The progressive stages of our collective evolution.</p>
+</div>
+<div class="flex gap-4">
+<button class="p-3 rounded-full border border-outline-variant text-primary hover:bg-white transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="p-3 rounded-full border border-outline-variant text-primary hover:bg-white transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="discovery-deck flex overflow-x-auto gap-8 px-8 md:px-[calc((100vw-80rem)/2+2rem)] pb-12">
+<!-- Card 1 -->
+<div class="min-w-[320px] md:min-w-[400px] bg-white rounded-2xl shadow-sm border border-outline-variant/20 overflow-hidden group hover:shadow-md transition-shadow">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Primal spark of fire in a dark space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB01LJjujCiTOY5jdUVMWSMPf2b3-UQPUcgiDwtqnTfV6bGBG9qyLILl1RuVyuF9IOt_UUT5fLzTq_er7RVouc1ycoLq-vubqnl7kt4R-GC0bQ_ExGtW58jr5138O3uMJoFR1woIje1_N4lIHNXbnOKLHA415dZiLwlVL1wNzhTPno-gWq30FBVX5SAslEBbvvuavw4iRbCV7V4D-mx16LsUBL8S_peYRGHuOTvhedKY6gFemXcfQaBthJrvwbZgBGegMSnvfUVjvk"/>
+</div>
+<div class="p-8">
+<span class="text-secondary font-label text-xs uppercase tracking-widest mb-4 inline-block">Stage I: Emergence</span>
+<h3 class="font-headline text-2xl mb-4">The First Spark</h3>
+<p class="text-on-surface-variant mb-8 line-clamp-3">The instinctual beginning. We explore the primal moments where the drive to exist transforms into the desire to thrive.</p>
+<button class="text-primary font-headline italic text-lg hover:translate-x-1 transition-all flex items-center gap-2">
+                        Enter the Dawn
+                        <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="min-w-[320px] md:min-w-[400px] bg-white rounded-2xl shadow-sm border border-outline-variant/20 overflow-hidden group hover:shadow-md transition-shadow">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Two sets of footsteps in wet sand" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVnSmF2hM7B1KL_foisKGl2WFd-q1et4QVxGxx0HGFBb7O3njrMLEyZC0azHbcTLjnhfR1ZdXkPa-nrKllK3VkS0Uhc_qC-YKxOybolellUK6DILKT0YedPeSNm2djGSP7pLAv7f9J0rs0L0FPO5yzWUg8RWQdLdSEEqcrB8zxiEUmRe5W6-sOWYNi0qLN34Sd50Da-0KJyc_E7oJRlYOj1i1rXLJjtErky6IVka5heBLmyGomgtnvbLghNtz7jykOrACPjmZEb6c"/>
+</div>
+<div class="p-8">
+<span class="text-secondary font-label text-xs uppercase tracking-widest mb-4 inline-block">Stage II: Connection</span>
+<h3 class="font-headline text-2xl mb-4">The Shared Path</h3>
+<p class="text-on-surface-variant mb-8 line-clamp-3">The geometry of partnership. How our resilience is fortified through the presence of another on the journey.</p>
+<button class="text-primary font-headline italic text-lg hover:translate-x-1 transition-all flex items-center gap-2">
+                        Walk Together
+                        <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="min-w-[320px] md:min-w-[400px] bg-white rounded-2xl shadow-sm border border-outline-variant/20 overflow-hidden group hover:shadow-md transition-shadow">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Plant sprout pushing through earth" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLUXpUwciqlCORZdXHdlNNgmeeE4NveoQieo9qUJZdWFUI3Dg0-S_IPBxbSlSKsUGF5pPKWYN4qzbmzz7vipe6m1ehD8mBBEI2kFxkYZUsXk7GRsRBSvu4twGwbMx1kiIzZS_pZD3VkQbskN2bZbWSGZcdEmaM9O0-8Tt-1K_oukxT_WrgLVGG8BxTJha4LPUZEtbZnb3de5ISKS6T7TBtmZpbMyzbqctKBpjco25EBbz0ACL_rml-7hksRLdGa06dxbXUdPMrIII"/>
+</div>
+<div class="p-8">
+<span class="text-secondary font-label text-xs uppercase tracking-widest mb-4 inline-block">Stage III: Transcendence</span>
+<h3 class="font-headline text-2xl mb-4">The Quiet Strength</h3>
+<p class="text-on-surface-variant mb-8 line-clamp-3">Finding the internal reservoir. A reflection on the moments where we outgrow our own expectations.</p>
+<button class="text-primary font-headline italic text-lg hover:translate-x-1 transition-all flex items-center gap-2">
+                        Witness Growth
+                        <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- The Resilience Wall -->
+<section class="py-32 bg-background">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center max-w-2xl mx-auto mb-20">
+<h2 class="font-headline text-4xl md:text-5xl mb-6">Visual Evolution</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed">A visual anthology of how life adapts, persists, and finds beauty in the most unlikely of transitions.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+<div class="space-y-4 md:space-y-8">
+<div class="aspect-square rounded-3xl overflow-hidden bg-surface-container group">
+<img class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="Moss on stone" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH4dblA0HbsuHnWEVW-vOLc_PCgeClC2wuvv6HjlX1youNh6MDLxdG9QmJVAs7ZWelaP77rcGzg94WR5k0MAVYg60LhqWqMDH0QgfOXe5twdo6q8Z6H9Y-0U0wH3OkG8H6t_YvciNYMlFlyRYRPu97JOkGPz42SzK2LI_o5wDTee3rbdvYiWA7w2mEbK5bneRehoBs3i9-VyJwBqlbar2JbeOIqaQCuvD-K7OxlTnXRQHiDeB5HqhtQpXuKVN3de1lnVyjoNDloKA"/>
+</div>
+<div class="aspect-[3/4] rounded-3xl overflow-hidden bg-surface-container group">
+<img class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="Mist over mountains" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_jzf0xE3Jpu717LjqVbW_r94qtjbQoqCfdKBM3A1p2TK3vw0oFGB1PwE8Kas6eRAZ4iSmgunCgGfX-fbxWZ0gXESMy16Nqmtt5Jll_Nii-eb3qvDkykyAQ_1uD8uxz3S-3sUszAsV9s2yN60IXPbHrJc_WSleFKO31i3-3c88OD4IXdRIGf4XfHTQUtaI2tniJ1XgScSlfX8D97As1a5d9ONRCTroNY0S1imZ8Zugr15RF-Q_MyZHFrwGI7ASOKMJvo_NmNKW9jM"/>
+</div>
+</div>
+<div class="pt-12 space-y-4 md:space-y-8">
+<div class="aspect-[4/5] rounded-3xl overflow-hidden bg-surface-container group">
+<img class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="Linen texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYtlBfgI9U8-ZGZovVC-lY45w5ctE0cV0HIy1APjI97ez4acqr-h8NtiHKc0f_zP8NXg3YKsp2GicgGYVwcMsuIPAZOAfpmC_0h-IUfLUpm1bojP5346R_vzMfZaPOCnwqNYIphp_lQx6mNnmtJJH9cBzYPjzbk6f_f_nq6oNYpkeIaO4R1dinkFmzCc_Di25XVm6iJ085oqJpXwFPSLbXwMNnTqA-fLphWmhOxiBLJMlmGgGHnb9we5xkFMB9Icff4ipa7zUNKnk"/>
+</div>
+<div class="aspect-square rounded-3xl overflow-hidden bg-surface-container group">
+<img class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="Forest canopy light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPKQ1KwUASQswhDNBpiGasicc4sR9GaiA0sIdUGi7vbGh7KAmzjA_VXuXQR_WIrSArxzMvD2jWhgTlB2HMtYdM6_4gJWRVtOvPt-e4TgTFU0UfTWi0K9-xyJDHgAkTXSqxtuxvQ_FTSRF8mAEIH9rQwI4PJAD6g5Qbvs5DwwhLF7x_HXF4m4kKEjF2iqf2vhpE6JY8WYPNqEVC0QiWwKrzSb44h8KF6p6ERjF_ev8iBUmvpCb3e9eMw4NFPs0f7dIIFNcYQpHBHts"/>
+</div>
+</div>
+<div class="space-y-4 md:space-y-8">
+<div class="aspect-square rounded-3xl overflow-hidden bg-surface-container group">
+<img class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="Wildflower meadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf1z3umAgnXKpxCEUD-_VtEOpjTIFuy2cS9V3laO3RqX0I0sM5vtD3SL6bfoXpNyCgmhV-EIjJ9pKy5UST3BztTFoJIWiFWtNyVYzEbx_629YtNN22-hub00X3ZRUo3iHl-qUCMcw_k8uGzQPTyLEru0bbW3pnVBAaDsSRTaoI5THThLiJXrCVFacxIppE_kws1ILaI8eNYAGq-mUOtqgVjhZrr32tL9qZ1cjUCD8n1_6ESjLbtY-8-3qchvHX-r4DJmCt7nlh7Q0"/>
+</div>
+<div class="aspect-[3/4] rounded-3xl overflow-hidden bg-surface-container group">
+<img class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="Cairn stones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBmwTLEtkuFjkAHmuA7NYRxr4GwHithHmTvRTNOqCOVu5wLmMqdMSg_mA4Z7Jodq-eQQVru-PZAnp5BZiWpk69LKOuKkPm-4R0z_s16RxctPT0M1FunQqzwx8o-47U08uIwwqTqek4rujZPwxZAlWzk-uoSZQ8s-Q10CP04GqchqFBD7WIF0SSj53dA5EU9mVNxYkJqHE2Qsaqhb7hJlCfyRUOyRoOM9bdqQbUCOH3Zne8KHk3E0MvPm6bILlRU7nUhAmXRDKmzh0"/>
+</div>
+</div>
+<div class="pt-12 space-y-4 md:space-y-8">
+<div class="aspect-[4/5] rounded-3xl overflow-hidden bg-surface-container group">
+<img class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="Brick archway with ivy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtXLX60qtPP3fBnL6r9qDGKYzHxLD5YRXjMhCZDn7jEJoINWtTgdOpzcpTVr6nMms-Y0kPly4tSu8t0PdZ-v27ZLn-UuuR0HuQKDEl21nQC4beCjUmvftz-WljGydm31oUrefDagG_XryD0V518y1Vij_sh9NiG85pf2jj7_Ulgno-mE_ygagII9NfBG8C4QiZ_ZaXCXNfG8RR-DRpuv_QlmJyBeZwSGGPVlGHFt4bZXp4fEGnTHqopZhukaSDk1Fufl-GqOldg6o"/>
+</div>
+<div class="aspect-square rounded-3xl overflow-hidden bg-surface-container group">
+<img class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="Abstract growth pattern" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY6lYxT_fDEgIwG7G3V7igSCXYE-93Pki9RQxgvlrr_C7uVhBbnieWcHH8LHHOXFpDIcShj6DJNudcGCL0szkHbI7eWTmJnE-55Mlt84q8P0cJqkeYIN5rOf7bHsdEFoJ5LS0LB6emYElWe0MNR3jmCaNRPlQ_dn736lUcKI8JdBdtePrJEm4kgUk8EUYUskkJ2k1CSr-EpK5Ihf-QvFyh9NaG6fI1qf_qgvHqXuNBw1dTPJpwaWjU3UJOIdBGGYywOxThl8kGnx4"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission Statement Section -->
+<section class="max-w-5xl mx-auto px-8 py-32">
+<div class="bg-surface-container-low rounded-[3rem] p-12 md:p-20 text-center relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+<span class="text-secondary font-label text-sm uppercase tracking-widest mb-6 block">Our Mission</span>
+<h2 class="font-headline text-4xl md:text-5xl mb-8">The Observer's Intent</h2>
+<div class="max-w-3xl mx-auto space-y-6 text-on-surface-variant text-lg leading-relaxed mb-12">
+<p>
+                    Fran Beebe is a collective effort to center the story, not the storyteller. My mission is to provide a mirror, not a window—a place where your own experiences of evolution can find expression through these shared observations.
+                </p>
+<p>
+                    In a world often defined by loud individual identities, <em>Evolve</em> seeks the quiet, universal threads that connect us all. This project is dedicated to the belief that by observing the smallest acts of resilience, we can better understand our own capacity for growth.
+                </p>
+</div>
+<div class="w-12 h-0.5 mx-auto bg-primary/20 rounded-full"></div>
+</div>
+</section>
+<!-- Get the Book -->
+<section class="py-32 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline text-4xl md:text-5xl mb-4 text-on-surface">Bring Evolve Home</h2>
+<p class="text-on-surface-variant italic">Secure your copy of the journey.</p>
+</div>
+<div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+<!-- Physical Card -->
+<div class="bg-surface-container p-10 rounded-3xl flex flex-col items-center text-center group hover:bg-surface-container-high transition-all border border-transparent hover:border-primary/10">
+<span class="material-symbols-outlined text-4xl text-primary mb-6">auto_stories</span>
+<h3 class="font-headline text-2xl mb-2">Heirloom Edition</h3>
+<p class="text-on-surface-variant mb-8 text-sm">Hardbound with sustainable cloth and debossed detailing. Designed to age with you.</p>
+<div class="mt-auto">
+<span class="text-2xl font-body font-semibold text-on-surface mb-6 block">$34.00</span>
+<button class="px-10 py-3 bg-primary text-on-primary rounded-full font-body text-sm hover:shadow-lg transition-all">Order Hardcover</button>
+</div>
+</div>
+<!-- E-Book Card -->
+<div class="bg-surface-container p-10 rounded-3xl flex flex-col items-center text-center group hover:bg-surface-container-high transition-all border border-transparent hover:border-secondary/10">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6">menu_book</span>
+<h3 class="font-headline text-2xl mb-2">Digital Journal</h3>
+<p class="text-on-surface-variant mb-8 text-sm">High-fidelity digital layout. Includes exclusive atmospheric audio reflections.</p>
+<div class="mt-auto">
+<span class="text-2xl font-body font-semibold text-on-surface mb-6 block">$14.00</span>
+<button class="px-10 py-3 bg-secondary text-on-secondary rounded-full font-body text-sm hover:shadow-lg transition-all">Download E-Book</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="py-32 px-8 bg-primary/5">
+<div class="max-w-3xl mx-auto text-center">
+<h2 class="font-headline text-3xl md:text-4xl mb-6 text-on-surface">Join the Circle</h2>
+<p class="text-on-surface-variant mb-10 text-lg">A monthly note of reflection on life’s evolving landscape. No noise, just perspective.</p>
+<form class="flex flex-col md:flex-row gap-4">
+<input class="flex-grow bg-white border border-outline-variant/30 focus:ring-1 focus:ring-primary focus:border-primary rounded-xl px-6 py-4 text-on-surface placeholder:text-outline/50 transition-all outline-none" placeholder="Your email address" type="email"/>
+<button class="px-8 py-4 bg-primary text-on-primary rounded-xl font-body font-medium hover:opacity-90 active:scale-95 transition-all">Connect</button>
+</form>
+<p class="mt-6 text-xs text-outline font-label uppercase tracking-widest">Thoughtful engagement, always.</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t border-outline-variant/10 py-12 px-8">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto gap-4">
+<div class="text-on-surface-variant/60 font-sans text-sm tracking-wide font-body">
+            © 2024 Fran Beebe. All rights reserved.
+        </div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant/60 hover:text-primary transition-colors font-body text-sm tracking-wide" href="#">Privacy</a>
+<a class="text-on-surface-variant/60 hover:text-primary transition-colors font-body text-sm tracking-wide" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</body></html>
